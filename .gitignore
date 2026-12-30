@@ -1,0 +1,33 @@
+# Build output
+build/
+build-*/
+out/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# Compiled binaries / objects
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.dll
+*.pdb
+*.ilk
+*.exp
+
+# Runtime score file (created locally when the game is played)
+leaderboard.txt
+
+# Editor / IDE / OS junk
+.vs/
+*.user
+*.suo
+*.VC.db
+Thumbs.db
+desktop.ini
+.DS_Store
