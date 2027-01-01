@@ -146,7 +146,8 @@ MagicTilesDSA_VSCode/
 ├── README.md               this file
 ├── REPORT.md               short lab report + viva notes
 ├── INSTALL_STEPS.md        step-by-step Windows setup
-├── assets/                 bundled font (DejaVu Sans Bold)
+├── LICENSE                 MIT license (code and original assets)
+├── assets/                 bundled font (DejaVu Sans Bold) + its license file
 ├── src/
 │   ├── DataStructures.h    Queue, Stack, TileList, HashMap (growing),
 │   │                       ScoreBST, Graph (BFS/DFS), Insertion/Merge sort
@@ -164,3 +165,9 @@ MagicTilesDSA_VSCode/
     ├── screenshots/        01_menu.png … 06_gameover.png
     └── logs/               playtest_log.txt, dsa_tests_log.txt, benchmark_log.txt
 ```
+
+## License
+
+This project (code and original assets) is released under the [MIT License](LICENSE).
+
+The bundled **DejaVu Sans Bold** font (`assets/DejaVuSans-Bold.ttf`) is distributed under the DejaVu Fonts License (based on the Bitstream Vera Fonts License) — see [`assets/DejaVuSans-LICENSE.txt`](assets/DejaVuSans-LICENSE.txt).
