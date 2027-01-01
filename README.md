@@ -34,6 +34,22 @@ full CEP benchmark suite, unit tests, automated playtest and report:
 - Type your name on the menu; your best score is saved to
   `leaderboard.txt` and shown on the game-over leaderboard.
 
+## System requirements
+
+| Item | Requirement |
+| --- | --- |
+| Operating system | Windows 10 or 11, 64-bit (verified on Windows 11 Pro) — or Linux / macOS built from source with CMake and SFML 2.6 |
+| Processor | 64-bit x64 CPU (verified on Intel Core i5-8350U @ 1.70 GHz) |
+| Memory | 4 GB RAM or more — the game itself uses about 73 MB at the menu |
+| Graphics | OpenGL-capable GPU with current drivers (verified on Intel UHD Graphics 620); 480×800 game window |
+| Display | At least 480×800; a 1080p or taller display is recommended for the portrait window |
+| Audio | An audio output device for the lane notes and music (`M` mutes) |
+| Storage | About 16 MB of files (about 25 MB including git history); about 110 MB of build output in the verified MSYS2 build. Allow more space during the first build, when SFML 2.6.1 is downloaded and compiled |
+| Internet | Needed once on the first build if SFML 2.6 is not already installed (CMake downloads SFML 2.6.1); not needed to run the game |
+| Runtime | No extra install for the Windows build — SFML is linked statically and `openal32.dll` + the font are copied next to the executable |
+
+Verified configuration: Windows 11 Pro 64-bit, Intel Core i5-8350U @ 1.70 GHz, Intel UHD Graphics 620, 1920×1080 display. On this machine the 42 unit assertions pass, the playtest captures the 6 screenshots, and the game uses about 73 MB of RAM at the menu. See [Build & run](#build--run) for the build steps.
+
 ## Data structures and algorithms used
 
 | Structure / Algorithm | Where | Why it fits |
