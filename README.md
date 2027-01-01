@@ -15,6 +15,10 @@ full CEP benchmark suite, unit tests, automated playtest and report:
 - **Screenshots:** `docs/screenshots/01_menu.png` … `06_gameover.png`
 - **Logs:** `docs/logs/playtest_log.txt`, `dsa_tests_log.txt`, `benchmark_log.txt`
 
+## Download (Windows)
+
+**Just want to play?** Download [`MagicTiles-playable-win64.zip`](https://github.com/naeemurrahman-ee/magic-tiles-dsa/releases/latest/download/MagicTiles-playable-win64.zip) (about 3 MB) from the [latest release](https://github.com/naeemurrahman-ee/magic-tiles-dsa/releases/latest), unzip it and run `MagicTiles.exe`. The zip bundles the executable, SFML's `openal32.dll`, the MinGW runtime DLLs (`libgcc_s_seh-1.dll`, `libstdc++-6.dll`, `libwinpthread-1.dll`), the font and `HOW_TO_PLAY.txt` — no installer, compiler or MSYS2 needed.
+
 ## How to play
 
 | Key | Action |
